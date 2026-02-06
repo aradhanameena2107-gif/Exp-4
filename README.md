@@ -29,7 +29,7 @@ Sets are mathematically powerful, allowing for operations that compare different
 
 ALGORITHM:
 
-Problem 1: Unique Event Participants
+PROBLEM 1: Unique Event Participants
 
 Objective: Remove duplicate registrations from a list of names.
 
@@ -41,7 +41,7 @@ Objective: Remove duplicate registrations from a list of names.
 
 4. Display the final collection of unique names.
 
-Problem 2: Common Elective Subjects
+PROBLEM 2: Common Elective Subjects
 
 Objective: Identify subjects chosen by all three students.
 
@@ -53,7 +53,7 @@ Objective: Identify subjects chosen by all three students.
 
 4. Print the resulting set containing only the common subjects.
 
-Problem 3: Club Membership Analysis
+PROBLEM 3: Club Membership Analysis
 
 Objective: Find students enrolled in both clubs and those enrolled in only one.
 
@@ -65,7 +65,7 @@ Objective: Find students enrolled in both clubs and those enrolled in only one.
 
 4. Output both the list of dual-club members and single-club members.
 
-Problem 4: Absent Students
+PROBLEM 4: Absent Students
 
 Objective: Find students who are in the master list but not in the attendance list.
 
@@ -81,7 +81,7 @@ Objective: Find students who are in the master list but not in the attendance li
 
 4. Display the resulting absent set.
 
-Problem 5: Remove Invalid Entries
+PROBLEM 5: Remove Invalid Entries
 
 Objective: Update a course list by removing a specific discontinued code.
 
