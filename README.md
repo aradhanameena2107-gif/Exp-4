@@ -1,3 +1,5 @@
+AIM: Study of sets in Python
+
 THEORY : Python Sets
 
 - A Set is an unordered collection of items where every element is unique (no duplicates) and must be immutable (though the set itself is mutable). In Python, sets are written with curly brackets {}.
@@ -6,7 +8,7 @@ Key Characteristics:
 
 - Unordered: The items in a set do not have a defined order; they may appear in a different order every time you use them and cannot be referred to by index or key.
 
-- nchangeable (Immutable Elements): While you can add or remove items from a set, the individual elements must be of an immutable type (like strings, ints, or tuples).
+- Unchangeable (Immutable Elements): While you can add or remove items from a set, the individual elements must be of an immutable type (like strings, ints, or tuples).
 
 - Unique Elements: Sets automatically filter out duplicate values. If you try to add "apple" to a set that already contains it, the set remains unchanged.
 
